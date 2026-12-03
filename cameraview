@@ -1,0 +1,8 @@
+// Phase 2 will put the live <video> and the Three.js canvas here.
+export default function CameraView() {
+  return (
+    <div className="camera-view">
+      <p className="camera-placeholder">Camera feed will appear here</p>
+    </div>
+  )
+}
